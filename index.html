@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpendWise - Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>SpendWise</h1>
+      <p>Track your daily expenses and stay on budget</p>
+    </header>
+
+    <section class="summary">
+      <div class="card">
+        <span>Total Spent</span>
+        <strong id="total-spent">$0.00</strong>
+      </div>
+      <div class="card">
+        <span>Transactions</span>
+        <strong id="total-count">0</strong>
+      </div>
+    </section>
+
+    <form id="expense-form" class="form">
+      <input type="text" id="title" placeholder="Expense title (e.g. Groceries)" required />
+      <input type="number" id="amount" placeholder="Amount" step="0.01" min="0.01" required />
+      <select id="category">
+        <option value="Food">Food</option>
+        <option value="Transport">Transport</option>
+        <option value="Bills">Bills</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Other">Other</option>
+      </select>
+      <button type="submit">Add Expense</button>
+    </form>
+
+    <ul id="expense-list" class="list"></ul>
+
+    <footer class="footer">
+      <p>SpendWise App • Deployed with GitHub &amp; Netlify</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
